@@ -10,7 +10,7 @@ After a suspicious payment, the facts may be scattered across receipts, messages
 
 [Try Cyber Sahara](https://saranshxgupta-oss.github.io/Cyber-Sahara/) · [Watch or download the MP4](https://raw.githubusercontent.com/saranshxgupta-oss/Cyber-Sahara/main/Cyber-Sahara.mp4) · [English subtitles](Cyber-Sahara.srt)
 
-The public demo runs the synthetic workflow in the browser. Use fictional data. Live AI requires the server version below. At 02:00 in the video, Gemini reads MOCK58274 from the receipt while the entered reference ends in 75. The user checks the discrepancy and reruns the corrected case in synthetic mode.
+The public demo defaults to synthetic processing in the browser. To test live analysis, load the fictional example, select **Live Gemini**, continue and optionally attach [the fictional receipt](tests/demo-upi.png). The case and attachment go through the Vercel API to Gemini. Use fictional data only. If service is unavailable, select **Choose synthetic demo** and run again. Switching clears the attachment and retains typed details. At 02:00 in the video, Gemini reads MOCK58274 from the receipt while the entered reference ends in 75. The user checks the discrepancy and reruns the corrected case in synthetic mode.
 
 ## Quick demo
 
@@ -25,7 +25,7 @@ Install Node.js and npm, then run `npm ci` and `npm run dev`; open http://localh
 - [Next.js and React interface](src/components/Workflow.tsx) manages the case in memory. Orbit and Pages provide direct navigation.
 - [Server route](src/app/api/workflow/route.ts) validates requests and dispatches agent tool calls. The model can request case evaluation, gap detection, curated guidance, field updates and response preparation. The activity log shows the executed calls.
 - [TypeScript workflow](src/lib/incidents/workflow.ts) checks conflicts and builds the timeline, action plan and draft. Existing values take priority over conflicting model suggestions.
-- To reproduce the GitHub Pages build, run `node build-pages.mjs` after installing dependencies. It exports a synthetic-only copy to `.pages-build/out` under the `/Cyber-Sahara` base path.
+- To reproduce the GitHub Pages build, run `node build-pages.mjs` after installing dependencies. It exports a static client to `.next-phase3-public/out` under the `/Cyber-Sahara` base path. Preserve the separate `demo/` video folder on publication. The hosted API accepts browser requests from the GitHub Pages origin. The API key stays on the server.
 
 ## How it works
 
