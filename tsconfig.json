@@ -1,0 +1,66 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ]
+    },
+    "allowImportingTsExtensions": true
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    ".next-phase2/types/**/*.ts",
+    ".next-phase2/dev/types/**/*.ts",
+    ".next-verify/types/**/*.ts",
+    ".next-verify/dev/types/**/*.ts",
+    ".next-gemini/types/**/*.ts",
+    ".next-gemini/dev/types/**/*.ts",
+    ".next-close/types/**/*.ts",
+    ".next-close/dev/types/**/*.ts",
+    ".next-phase3/types/**/*.ts",
+    ".next-phase3/dev/types/**/*.ts",
+    ".next-phase3b/types/**/*.ts",
+    ".next-phase3b/dev/types/**/*.ts",
+    ".next-phase3-final/types/**/*.ts",
+    ".next-phase3-final/dev/types/**/*.ts",
+    ".next-phase3-fit/types/**/*.ts",
+    ".next-phase3-fit/dev/types/**/*.ts",
+    ".next-phase3-review/types/**/*.ts",
+    ".next-phase3-review/dev/types/**/*.ts",
+    ".next-phase3-demo/types/**/*.ts",
+    ".next-phase3-demo/dev/types/**/*.ts",
+    ".next-phase3-ready/types/**/*.ts",
+    ".next-phase3-ready/dev/types/**/*.ts",
+    ".next-phase3-submit/types/**/*.ts",
+    ".next-phase3-submit/dev/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

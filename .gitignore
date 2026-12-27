@@ -134,3 +134,16 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+.env*
+!.env.example
+
+.next-phase2/
+.next-verify/
+.next-gemini/
+.next-close/
+.next-phase3*/
+
+/.next-film/
+/.pages-build/
+/next-env.d.ts
+/Cyber-Sahara-Submission.zip
